@@ -1,0 +1,44 @@
+/* AeroSim-style theme. Palette: orange, cyan, pink, ink, white */
+:root{--orange:#F0601E;--cyan:#4BEEEE;--pink:#FF619A;--bg:#0E0F10;--panel:#17181a;--field:#222326;--panel2:#222326;--line:#ffffff12;--muted:#8b8e93;--text:#fff;--accent:var(--orange);--accent2:var(--cyan);--gap:10px;--r:18px;color-scheme:dark}
+body{font:13px/1.45 "Neue Montreal","PP Neue Montreal",Inter,"Segoe UI",system-ui,sans-serif}[lang=fa] body{font-family:Vazirmatn,"Segoe UI",Tahoma,sans-serif}
+.topbar{height:64px;border:0;background:none;padding:0 16px}.brand{font-size:18px;font-weight:500}.logo{border-radius:50%;background:linear-gradient(135deg,#ff7d3d,var(--orange));color:var(--bg)}.project{border-color:var(--line)}
+.btn{border:1px solid var(--line);background:var(--field);color:var(--text);border-radius:999px;padding:8px 15px;font-weight:500}.btn:hover{border-color:#ffffff40}
+.btn.primary{background:linear-gradient(180deg,#ff7d3d,var(--orange));border-color:transparent;color:#fff;box-shadow:0 0 22px #f0601e40;font-weight:600}
+.btn.accent{border-color:#f0601e55;color:var(--orange);background:linear-gradient(180deg,#f0601e12,#f0601e24)}.btn.accent:hover{background:#f0601e33}
+.btn[aria-pressed=true]{background:var(--orange);border-color:var(--orange);color:#fff}.btn:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--cyan)}
+.main .chat,.main .workspace,.main .side{background:none;border:0}.chat,.workspace{gap:var(--gap)}
+.ai-head,.messages,.composer,.viewport,.simbar,.side section,.side h2{background:var(--panel);border:1px solid var(--line);border-radius:var(--r)}
+.panel-head.ai-head{height:56px;flex:none}.head-right{color:var(--muted)}
+.chat .messages{min-height:0}.chat .composer{padding:10px}
+.bubble{background:var(--field);border:0;border-radius:14px;color:#e9eaec}.user .bubble{background:#f0601e22;border:0}.who{font-size:10px}
+.input-wrap{background:var(--field);border:1px solid transparent;border-radius:14px}.input-wrap:focus-within{border-color:var(--orange)}
+.workspace{position:relative}.viewport{overflow:hidden}
+.view-title{display:none}.view-tools{margin:0;justify-content:center}
+.overlay-label{background:#17181ad9;border-color:var(--line);border-radius:999px;color:#cfd1d4}
+#tip:not([hidden]){display:block;padding:12px 16px;border-radius:16px;min-width:150px;background:radial-gradient(120% 90% at 20% 110%,#ff619a40,transparent 70%),#1b1c1eee;box-shadow:0 14px 34px #0009;backdrop-filter:blur(14px)}
+#tip b{display:block;font-size:24px;font-weight:500;line-height:1.25;color:#fff}#tip small{display:block;font-size:11px;color:var(--muted)}
+#axes{position:absolute;top:8px;inset-inline-end:8px;width:76px;height:76px;pointer-events:none;font-size:10px}
+.simbar{overflow:hidden}.simhead{border:0;padding:9px 12px}.simhead b{font-weight:500;font-size:14px}
+.simbody{background:none;gap:var(--gap);padding:0 10px 10px}.simbody section{background:#1d1e21;border-radius:14px}
+.simbody h4,.side h3{text-transform:none;letter-spacing:0;font-size:13px;font-weight:500;color:var(--text)}
+.field input{background:var(--field);border:1px solid var(--line);border-radius:10px;padding:5px 9px}.check input{accent-color:var(--orange)}
+.side{padding:0;overflow:auto}.side section,.side h2{margin:0 0 var(--gap)}.side section{padding:14px}.side h2{padding:14px;font-weight:500}
+.footer{border:0;background:none;padding:0 18px}
+dialog{border-radius:var(--r);border-color:var(--line)}dialog input,dialog select{background:var(--field);border-color:var(--line);border-radius:12px}
+.splitter,.splitter:focus-visible{background:linear-gradient(var(--line),var(--line)) center/0 40px no-repeat;border-radius:9px}.splitter:hover,.splitter:focus-visible,.splitter.drag{background:linear-gradient(var(--orange),var(--orange)) center/3px 56px no-repeat}
+*{scrollbar-width:thin;scrollbar-color:#ffffff26 transparent}
+@media(min-width:651px){.main{grid-template-columns:var(--left,320px) var(--gap) minmax(0,1fr) var(--gap) var(--right,290px);padding:0 var(--gap)}}
+/* Glass: warm light behind, translucent panels above it */
+body{background:radial-gradient(60% 55% at 8% 100%,#f0601e3d,transparent 70%),radial-gradient(45% 45% at 92% 0%,#f0601e30,transparent 70%),radial-gradient(40% 40% at 60% 55%,#6b7a9025,transparent 70%),var(--bg)}
+.ai-head,.messages,.composer,.simbar,.side section,.side h2,dialog{background:linear-gradient(150deg,#ffffff14,#ffffff06);border:1px solid #ffffff1f;backdrop-filter:blur(22px) saturate(130%);box-shadow:inset 0 1px 0 #ffffff14}
+dialog{background:#1b1c1ecc}.overlay-label{background:#ffffff12;border-color:#ffffff24;backdrop-filter:blur(18px)}
+.simbody section{background:#ffffff0a;border:1px solid #ffffff14;display:flex;flex-direction:column;min-height:0;padding:10px 12px}
+:root{--bottom:clamp(290px,43vh,350px)}.simbody{overflow:hidden;grid-auto-rows:minmax(0,1fr)}.sbody{flex:1;min-height:0;overflow:auto}
+.sfoot{display:flex;justify-content:flex-end;padding-top:8px}
+.sims{display:flex;flex-direction:column;gap:6px}
+.sims .check{position:relative;align-items:center;padding:7px 12px;border:1px solid #ffffff30;border-radius:12px;background:#ffffff08}
+.sims .check:hover{border-color:#ffffff66}.sims input{position:absolute;opacity:0;pointer-events:none}
+.sims .check:has(:checked){border-color:var(--orange);background:var(--orange);color:#fff;box-shadow:0 0 16px #f0601e55}
+.sims .check:has(:focus-visible){outline:2px solid #fff;outline-offset:1px}
+.user .bubble{background:#f0601e33}
+.btn{white-space:nowrap}.logo{background:linear-gradient(135deg,#ff7d3d,#F0601E);color:#fff}
